@@ -45,5 +45,11 @@ teams
 * `PATCH /api/team/:id` - edit a team
 * `DELETE /api/team/:id` - remove a team
 
+team members
+
+* `GET /api/:teamId/teammembers` - returns team members
+* `GET /api/:teamId/teammembers/:teamMemberId` - returns a team member
+* `POST /api/:teamId/teammembers` - adds a team member 
+* `DELETE /api/:teamId/teammembers/:teamMembersId` - remove a team member
 
 
