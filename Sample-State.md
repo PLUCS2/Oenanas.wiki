@@ -106,13 +106,13 @@
     teamMembers: {
       30: {
         id: 30,
-	user_id: 10,
-	team_id: 14
+	userId: 10,
+	teamId: 14
       },
       7: {
         id: 7,
-	user_id: 1, 
-	team_id: 3
+	userId: 1, 
+	teamId: 3
       },
   },
   ui: {
