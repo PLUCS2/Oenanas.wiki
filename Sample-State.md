@@ -26,7 +26,7 @@
 	dueDate: April 11
       },
     },
-    Tasks: {
+    tasks: {
       4: {
         id: 4, 
         projectId: 6, 
@@ -59,10 +59,12 @@
     users: {
       11: {
         id: 11,
-        first_name: “Sam“,
-	last_name: “Schuler”, 
+        firstName: “Sam“,
+	lastName: “Schuler”, 
         email: “sschuler@company.net”, 
-        company_id: 3, 
+        role: "CEO", 
+        pronouns: "she/her", 
+        aboutMe: "I love what I do", 
 	projects: [2,1], 
 	tasks: [12, 31, 62]
       },
@@ -71,7 +73,9 @@
         first_name: “Elle“,
 	last_name: “Woods”, 
         email: “ellie@blondie.com”, 
-        company_id: 5, 
+        role: "Chef", 
+        pronouns: "she/her", 
+        aboutMe: "I like to bake pink foods", 
 	projects: [3], 
 	tasks: [11, 12]
       },
