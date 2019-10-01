@@ -18,9 +18,6 @@ The following routes, defined in App, will render components between NavBar and 
   * `ProfileComponent`
   * `TaskIndex(filtered for user)`
   * `ProjectIndex(filtered for user)`
-* `/project/:projectId`
-  * `ProjectShow`
-  * `TaskIndex(filtered by project)`
 * `/task/new`
   * `TaskCreate`
 * `/task/:taskId`
@@ -36,4 +33,7 @@ The following routes, defined in App, will render components between NavBar and 
   * `ProjectCreate`
 * `/projects/:projectId/edit`
   * `ProjectEdit`
+* `/project/:projectId`
+  * `ProjectShow`
+  * `TaskIndex(filtered by project)`
 
