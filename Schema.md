@@ -6,7 +6,9 @@
 | first_name      | string     | not null, index               |
 | last_name       | string     | not null, index               |
 | email           | string     | not null, index, unique       |
-| company_id      | integer    | not null                      | 
+| role            | string     | not null                      | 
+| about_me        | text       |                               | 
+| pronouns        | string     | not null                      | 
 | password_digest | string     | not null                      |
 | session_token   | string     | not null, index, unique       |
 | created_at 	  | datetime   | not null 	               |
