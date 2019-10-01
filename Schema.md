@@ -56,7 +56,9 @@
 |----------------	|------------	|-------------------------------	|
 | id             	| integer    	| not null, primary key, unique 	|
 | project_id     	| integer    	| not null, foreign key, index  	|
-| user_id        	| integer    	| not null, index, foreign key  	|
+| assigned_id        	| integer    	| not null, index, foreign key  	|
+| creator_id        	| integer    	| not null, index, foreign key  	|
+| column_id        	| integer    	| not null, index, foreign key  	|
 | title          	| string     	| not null                      	|
 | description    	| text       	| not null                      	|
 | due_date       	| date       	| not null                      	|
