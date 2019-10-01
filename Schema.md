@@ -56,3 +56,14 @@
 | priority_level 	| string     	| not null, inclusive           	|
 | progress       	| string     	| not null, inclusive           	|
 | timestamps     	| timestamps 	| not null                      	|
+
+
+**COLUMNS** 
+
+| column name | data type  | details                       |
+|-------------|------------|-------------------------------|
+| id          | integer    | not null, primary key, unique |
+| name        | string     | not null, index               |
+| prev_id     | integer    | index                         |
+| next_id     | integer    | index                         |
+| timestamps  | timestamps | not null                      |
