@@ -70,8 +70,8 @@
       },
       19: {
         id: 19,
-        first_name: “Elle“,
-	last_name: “Woods”, 
+        firstName: “Elle“,
+	lastName: “Woods”, 
         email: “ellie@blondie.com”, 
         role: "Chef", 
         pronouns: "she/her", 
@@ -97,13 +97,13 @@
     teams: {
       5: {
         id: 5,
-	company_id: 12
+	description: "Manage finances of merger--accounting"
       },
       8: {
         id: 8,
-       	company_id: 10
+       	description: "Cloud Foundation Board" 
       },
-    team_members: {
+    teamMembers: {
       30: {
         id: 30,
 	user_id: 10,
