@@ -9,7 +9,8 @@
 | company_id      | integer    | not null                      | 
 | password_digest | string     | not null                      |
 | session_token   | string     | not null, index, unique       |
-| timestamps      | timestamps | not null                      |
+| created_at 	  | datetime   | not null 	               |
+| updated_at 	  | datetime   | not null 	               |
 
 
 **TEAM** 
