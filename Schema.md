@@ -59,6 +59,8 @@
 | assigned_id        	| integer    	| not null, index, foreign key  	|
 | creator_id        	| integer    	| not null, index, foreign key  	|
 | column_id        	| integer    	| not null, index, foreign key  	|
+| prev_id        	| integer    	| not null, index, foreign key  	|
+| next_id        	| integer    	| not null, index, foreign key  	|
 | title          	| string     	| not null                      	|
 | description    	| text       	| not null                      	|
 | due_date       	| date       	| not null                      	|
