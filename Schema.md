@@ -8,7 +8,7 @@
 | email           | string     | not null, index, unique       |
 | role            | string     | not null                      | 
 | about_me        | text       |                               | 
-| pronouns        | string     | not null                      | 
+| pronouns        | string     |                               | 
 | password_digest | string     | not null                      |
 | session_token   | string     | not null, index, unique       |
 | created_at 	  | datetime   | not null 	               |
