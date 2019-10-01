@@ -65,14 +65,18 @@
 	tasks: [11, 12]
       },
     },
-    columns: {
+    sections: {
       10: {
         id: 10,
-       	name: “Mateee”
+       	name: “Operations”, 
+        prevId: 3, 
+        nextId: 6
       },
-      3: {
-        id: 3,
-       	name: “Eluzure”
+      2: {
+        id: 2,
+       	name: “Fundraising”, 
+        prevId: 11, 
+        nextId: 8
       },
     }
     teams: {
