@@ -20,7 +20,7 @@
 | column name | data type  | details                       |
 |-------------|------------|-------------------------------|
 | id          | integer    | not null, primary key, unique |
-| company_id  | integer    | not null, index, foreign key  |
+| description | text       | not null                      |
 | created_at  | datetime   | not null 	                   |
 | updated_at  | datetime   | not null 	                   |
 
@@ -43,6 +43,7 @@
 | id          | integer    | not null, primary key, unique |
 | title       | string     | not null                      |
 | team_id     | integer    | not null, index, foreign key  |
+| owner_id    | integer    | not null, index, foreign key  |
 | description | text       | not null                      |
 | duedate     | date       | not null                      |
 | created_at  | datetime   | not null 	                   |
