@@ -19,7 +19,8 @@
 |-------------|------------|-------------------------------|
 | id          | integer    | not null, primary key, unique |
 | company_id  | integer    | not null, index, foreign key  |
-| timestamps  | timestamps | not null                      |
+| created_at  | datetime   | not null 	                   |
+| updated_at  | datetime   | not null 	                   |
 
 
 **TEAM MEMBERS** 
@@ -29,7 +30,8 @@
 | id          | integer    | not null, primary key, unique |
 | user_id     | integer    | not null, index, foreign key  |
 | team_id     | integer    | not null, index, foreign key  |
-| timestamps  | timestamps | not null                      |
+| created_at  | datetime   | not null 	                   |
+| updated_at  | datetime   | not null 	                   |
 
 
 **PROJECTS**  
@@ -41,7 +43,8 @@
 | team_id     | integer    | not null, index, foreign key  |
 | description | text       | not null                      |
 | duedate     | date       | not null                      |
-| timestamps  | timestamps | not null                      |
+| created_at  | datetime   | not null 	                   |
+| updated_at  | datetime   | not null 	                   |
 
 
 **TASKS**  
@@ -56,7 +59,8 @@
 | due_date       	| date       	| not null                      	|
 | priority_level 	| string     	| not null, inclusive           	|
 | progress       	| string     	| not null, inclusive           	|
-| timestamps     	| timestamps 	| not null                      	|
+| created_at            | datetime      | not null 	                        | 
+| updated_at            | datetime      | not null 	                        |
 
 
 **COLUMNS** 
@@ -67,4 +71,5 @@
 | name        | string     | not null, index               |
 | prev_id     | integer    | index                         |
 | next_id     | integer    | index                         |
-| timestamps  | timestamps | not null                      |
+| created_at  | datetime   | not null 	                   |
+| updated_at  | datetime   | not null 	                   |
