@@ -3,24 +3,27 @@
     projects: {
       1: {
         id: 1,
-        team_id: 2, 
+        teamId: 2, 
+        ownerId: 25, 
 	title: “MVP Creation”, 
 	description: “Assign teams, projects, and deadlines”, 
-	due_date: May 5
+	dueDate: May 5
       },
       2: {
         id: 2,
-        team_id: 5, 
+        teamId: 5, 
+        ownerId: 8, 
 	title: “Pitch Deck Editing”, 
 	description: “Redesign pitch deck, ensure citations”, 
-	due_date: June 1
+	dueDate: June 1
       },
       3: {
         id: 3,
-        team_id: 1, 
+        teamId: 1, 
+        ownerId: 3, 
 	title: “Publish New Recipes”, 
 	description: “Curate and trial new recipes”, 
-	due_date: April 11
+	dueDate: April 11
       },
     },
     Tasks: {
