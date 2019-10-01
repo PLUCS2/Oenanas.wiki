@@ -58,7 +58,7 @@
 | project_id     	| integer    	| not null, foreign key, index  	|
 | assigned_id        	| integer    	| not null, index, foreign key  	|
 | creator_id        	| integer    	| not null, index, foreign key  	|
-| column_id        	| integer    	| not null, index, foreign key  	|
+| section_id        	| integer    	| not null, index, foreign key  	|
 | prev_id        	| integer    	| not null, index, foreign key  	|
 | next_id        	| integer    	| not null, index, foreign key  	|
 | title          	| string     	| not null                      	|
@@ -70,7 +70,7 @@
 | updated_at            | datetime      | not null 	                        |
 
 
-**COLUMNS** 
+**SECTIONS** 
 
 | column name | data type  | details                       |
 |-------------|------------|-------------------------------|
