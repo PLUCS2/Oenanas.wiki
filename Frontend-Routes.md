@@ -33,7 +33,10 @@ The following routes, defined in App, will render components between NavBar and 
   * `ProjectCreate`
 * `/projects/:projectId/edit`
   * `ProjectEdit`
-* `/project/:projectId`
+* `/project/:projectId/list`
+  * `ProjectShow`
+  * `TaskIndex(filtered by project)`
+* `/project/:projectId/board`
   * `ProjectShow`
   * `TaskIndex(filtered by project)`
 
