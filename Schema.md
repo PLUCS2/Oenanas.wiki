@@ -44,8 +44,8 @@
 | title       | string     | not null                      |
 | team_id     | integer    | not null, index, foreign key  |
 | owner_id    | integer    | not null, index, foreign key  |
-| description | text       | not null                      |
-| duedate     | date       | not null                      |
+| description | text       |                               |
+| default_view| text       | not null                      |
 | created_at  | datetime   | not null 	                   |
 | updated_at  | datetime   | not null 	                   |
 
